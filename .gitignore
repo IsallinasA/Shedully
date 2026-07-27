@@ -1,0 +1,11 @@
+.DS_Store
+.env
+/node_modules/
+
+# React Router
+/.react-router/
+/build/
+/.superpowers/
+
+# Runtime persistent data store (seed is in app/domain/data/persistent/seed.ts)
+/.schedully-data/

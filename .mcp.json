@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "tailwindcss": {
+      "type": "sse",
+      "url": "https://gitmcp.io/tailwindlabs/tailwindcss"
+    },
+    "daisyUI": {
+      "type": "sse",
+      "url": "https://gitmcp.io/saadeghi/daisyui"
+    },
+    "react-router": {
+      "type": "sse",
+      "url": "https://gitmcp.io/remix-run/react-router"
+    }
+  }
+}

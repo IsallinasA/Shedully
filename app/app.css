@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@custom-variant dark (&:where([data-theme=schedully-dark], [data-theme=schedully-dark] *));
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark, schedully-light, schedully-dark;
+}
+
+@plugin "daisyui/theme" {
+  name: "schedully-dark";
+  default: false;
+  prefersdark: false;
+  color-scheme: dark;
+
+  --color-base-100: #0d1117;
+  --color-base-200: #161b22;
+  --color-base-300: #21262d;
+  --color-base-content: #c9d1d9;
+  --color-primary: #79c0ff;
+  --color-primary-content: #0d1117;
+  --color-secondary: #d2a6ff;
+  --color-secondary-content: #0d1117;
+  --color-accent: #7ee787;
+  --color-accent-content: #0d1117;
+  --color-neutral: #30363d;
+  --color-neutral-content: #c9d1d9;
+  --color-info: #79c0ff;
+  --color-info-content: #0d1117;
+  --color-success: #7ee787;
+  --color-success-content: #0d1117;
+  --color-warning: #ffa657;
+  --color-warning-content: #0d1117;
+  --color-error: #ff7b72;
+  --color-error-content: #0d1117;
+
+  --radius-selector: 0.5rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}
+
+@plugin "daisyui/theme" {
+  name: "schedully-light";
+  default: false;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-base-100: #f6f8fa;
+  --color-base-200: #ffffff;
+  --color-base-300: #e6edf3;
+  --color-base-content: #24292f;
+  --color-primary: #0969da;
+  --color-primary-content: #ffffff;
+  --color-secondary: #8250df;
+  --color-secondary-content: #ffffff;
+  --color-accent: #1a7f37;
+  --color-accent-content: #ffffff;
+  --color-neutral: #d0d7de;
+  --color-neutral-content: #24292f;
+  --color-info: #0969da;
+  --color-info-content: #ffffff;
+  --color-success: #1a7f37;
+  --color-success-content: #ffffff;
+  --color-warning: #9a6700;
+  --color-warning-content: #ffffff;
+  --color-error: #cf222e;
+  --color-error-content: #ffffff;
+
+  --radius-selector: 0.5rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}
